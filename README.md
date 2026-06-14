@@ -1,4 +1,4 @@
-# IgorDominguesPereira_AtiviadePatterns
+# IgorDominguesPereira_AtividadePatterns
 
 Atividade individual de Design Patterns com exemplos em Java.
 
